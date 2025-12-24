@@ -1,6 +1,6 @@
 # SecureFace AI
 
-This is a biometric access control system I built for my final year research project. It uses facial recognition and liveness detection to verify users and prevent spoofing attempts (like someone holding up a photo to the camera).
+This is a biometric access control system I built for my   research project. It uses facial recognition and liveness detection to verify users and prevent spoofing attempts (like someone holding up a photo to the camera).
 
 The system is built with Streamlit and uses InsightFace for the core face recognition tasks. It connects to a ChromaDB vector database to store and match face signatures securely.
 
