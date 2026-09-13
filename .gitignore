@@ -152,3 +152,7 @@ cython_debug/
 # IDE settings
 .vscode/
 .idea/
+
+# Secrets & local data
+data/secureface.db
+data/chromadb/
